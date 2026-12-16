@@ -1,0 +1,10 @@
+{
+  "name": "LinguaWorld Daily",
+  "description": "A gamified daily language-learning adventure across 32 world languages with voice practice, audio pronunciation, daily challenges, and mastery certificates.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
